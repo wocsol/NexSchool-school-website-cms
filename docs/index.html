@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kids School CMS Documentation</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <aside id="sidebar" class="sidebar">
+    <div class="side-section">
+      <div class="side-title">Start</div>
+      <a class="nav-link" href="#welcome"><span class="num">00</span>Welcome</a>
+      <a class="nav-link" href="#deployment"><span class="num">01</span>Deployment</a>
+      <a class="nav-link" href="#environment"><span class="num">02</span>Environment</a>
+      <a class="nav-link" href="#admin"><span class="num">03</span>Admin</a>
+      <a class="nav-link" href="#features"><span class="num">04</span>Features</a>
+      <a class="nav-link" href="#api"><span class="num">05</span>APIs</a>
+    </div>
+  </aside>
+  <main class="content">
+    <div class="doc-shell">
+      <section id="welcome" class="page active">
+        <div class="hero">
+          <span class="badge">Buyer-ready package</span>
+          <span class="badge">Next.js school CMS</span>
+          <h1>Kids School CMS Documentation</h1>
+          <p class="lead">This build is prepared for paid buyers and external packager deployment. Database provisioning and commercial packaging are handled outside the app.</p>
+        </div>
+        <h2>Product Summary</h2>
+        <p>Kids School CMS includes a public school website, administrator dashboard, employee and user portals, admission and career enquiry workflows, blog/news publishing, galleries, testimonials, popup banners, dynamic menus, CMS pages, school branches, programs, and site settings.</p>
+      </section>
+
+      <section id="deployment" class="page">
+        <h1>Deployment</h1>
+        <p class="lead">Prepare the database with your packager first, then configure and launch the app.</p>
+        <div class="steps">
+          <div class="step"><h3>Upload files</h3><p>Place the application source on the target server.</p></div>
+          <div class="step"><h3>Provision database</h3><p>Create/import the schema, seed data, and first administrator outside the app.</p></div>
+          <div class="step"><h3>Configure environment</h3><p>Create <code>.env.local</code> with database and NextAuth values.</p></div>
+          <div class="step"><h3>Build and start</h3><p>Install dependencies, build the Next.js app, and run the production server.</p></div>
+        </div>
+        <pre><code>npm install
+npm run build
+npm run start</code></pre>
+      </section>
+
+      <section id="environment" class="page">
+        <h1>Environment Configuration</h1>
+        <pre><code>DB_HOST=localhost
+DB_PORT=3306
+DB_USER=school_user
+DB_PASSWORD=strong-password
+DB_NAME=school_cms
+NEXTAUTH_URL=https://school.example.com
+NEXTAUTH_SECRET=replace-with-a-long-random-secret</code></pre>
+        <div class="callout warn"><b>Keep secrets private:</b> Do not ship production <code>.env.local</code>, build artifacts, or database backups in public packages.</div>
+      </section>
+
+      <section id="admin" class="page">
+        <h1>First Login And Setup</h1>
+        <p class="lead">Open <code>/admin</code> and sign in with the administrator account created by your packager/database import.</p>
+        <ol>
+          <li>Review Basic Settings and branding.</li>
+          <li>Update contact details, social links, and SEO defaults.</li>
+          <li>Configure homepage sections, programs, menus, CMS pages, galleries, blogs, testimonials, and popup banners.</li>
+          <li>Test public forms and user/employee login flows.</li>
+          <li>Change imported/default passwords before handover.</li>
+        </ol>
+      </section>
+
+      <section id="features" class="page">
+        <h1>Feature Access</h1>
+        <p>Bulk import/export and CMS page creation are enabled in this package. Buyers can change the application color scheme from Admin &gt; Basic Settings &gt; Theme Colors. The developer footer mark is fixed in the source and is not controlled from the admin panel.</p>
+      </section>
+
+      <section id="api" class="page">
+        <h1>API Overview</h1>
+        <table class="table">
+          <tr><th>Category</th><th>Examples</th></tr>
+          <tr><td>Authentication</td><td>/api/auth/[...nextauth], /api/auth/register, /api/auth/change-password</td></tr>
+          <tr><td>Admin CMS</td><td>Blogs, galleries, categories, testimonials, popup banners, pages, menus, users, settings, stats</td></tr>
+          <tr><td>Public Content</td><td>Blogs, galleries, testimonials, menus, programs, footer settings, slider images</td></tr>
+          <tr><td>Forms</td><td>Admission, contact, career, and enquiry endpoints</td></tr>
+          <tr><td>Profile</td><td>/api/user-profile, /api/update-profile</td></tr>
+        </table>
+      </section>
+    </div>
+  </main>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,66 @@
+{
+  "packageType": "premium-installer",
+  "template": "nextjs",
+  "payloadId": "8a97907b-02e9-4698-992b-5417c59d68ee",
+  "packageVersion": "0.1.0",
+  "generatedBy": "WOCSOL Builder",
+  "generatedAt": "2026-07-24T06:54:34.628Z",
+  "product": {
+    "name": "NexSchool - Kids School ERP - Complete School, Preschool & Daycare Management System",
+    "code": "kids-school-erp-complete-school-preschool-daycare-management-sys",
+    "version": "1.0.0"
+  },
+  "framework": "nextjs",
+  "runtime": {
+    "version": "premium-runtime-1"
+  },
+  "payload": {
+    "file": "nexschool-by-wocsol-wocsol-payload-2de4d35c.zip",
+    "size": 8192905,
+    "sha256": "4e43875b9f7fcc2b71ac5e0075682e921c0fb8071f31e3031a0c2897cd77de87",
+    "plaintextSize": 8192905,
+    "plaintextSha256": "b1a0a859c35abe43bfeb8ab31c9f869b0fe8ee8010e03453065adf9a033947ce",
+    "signature": "y2MVsj5vKHDjtS5zuQmlIR8Cpedu/JD3yt7J/3EDfwALkz4nEJrBApXmIrzBibDN7eoVs6q/HWhg/jwo7T4PDQ==",
+    "signatureAlgorithm": "Ed25519",
+    "signatureMessage": "{\"packageType\":\"premium-payload-artifact\",\"payloadId\":\"8a97907b-02e9-4698-992b-5417c59d68ee\",\"encryptedSha256\":\"4e43875b9f7fcc2b71ac5e0075682e921c0fb8071f31e3031a0c2897cd77de87\",\"encryptedSize\":8192905,\"plaintextSha256\":\"b1a0a859c35abe43bfeb8ab31c9f869b0fe8ee8010e03453065adf9a033947ce\",\"plaintextSize\":8192905,\"productCode\":\"kids-school-erp-complete-school-preschool-daycare-management-sys\",\"packageVersion\":\"0.1.0\",\"runtimeVersion\":\"premium-runtime-1\",\"encryptionAlgorithm\":\"AES-256-GCM\"}",
+    "signaturePublicKey": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAEjjQTW/MZa94iRhGfoLpghAl5QHzX/x4etgDfqj+aAU=\n-----END PUBLIC KEY-----\n",
+    "signatureKeyId": "8c02f4e4cb6a3e8f41e62858654f6eb4",
+    "downloadEndpoint": "/api/wocsol/payload/8a97907b-02e9-4698-992b-5417c59d68ee/download",
+    "encryption": {
+      "algorithm": "AES-256-GCM",
+      "keyId": "af4e481c1a9f71c43f6e38d45697b1e6",
+      "keyStrategy": "WOCSOL Main releases HKDF-derived decryption material only after activation",
+      "iv": "9bhd4WQPqimiiYW+",
+      "authTag": "ErrJPFYX3DhCvaeugQHupA==",
+      "requiresActivation": true,
+      "requiresInstallationCertificate": true
+    },
+    "binding": {
+      "requires": [
+        "licenseId",
+        "domain",
+        "installationId",
+        "fingerprintHash",
+        "payloadId",
+        "productCode",
+        "runtimeVersion"
+      ]
+    }
+  },
+  "license": {
+    "serverUrl": "https://wocsol.com",
+    "token": {
+      "required": true,
+      "signatureAlgorithm": "RS256",
+      "publicKey": "-----BEGIN PUBLIC KEY-----\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAtguqouRTxaMsjlwrIDNL\nd9kP1d0XtAPi2njbjwUU2K70LKhlUU77TYxRtHpYz7vK8OBiTzO/HZjmFO2k2cCK\nlftPRNOt1l8SQm2+bX9e/YPUCCHOn+ah+hmrS0sAZpm5oGHNHZ7LkxngALvb2QQ7\niegoS5YU9fPCvG6th4IFu7aaLhml/mVScnoAsUwwpA2k+wIOtWiK56yjtpp1MXeA\nHvqiBcNjAqBRtam90QYoO8S79YlGI6UekfgEMxhyYn3yKZjoa10txnJFV8tXjlHt\nZJtdU+hCcnuybL7VCCYhZ/LFsHRXo0PaOVQhFMGrlq2Idn+Vx2BJRhMaoL53opHg\nZwIDAQAB\n-----END PUBLIC KEY-----",
+      "publicKeyBase64": "LS0tLS1CRUdJTiBQVUJMSUMgS0VZLS0tLS0KTUlJQklqQU5CZ2txaGtpRzl3MEJBUUVGQUFPQ0FROEFNSUlCQ2dLQ0FRRUF0Z3Vxb3VSVHhhTXNqbHdySUROTApkOWtQMWQwWHRBUGkybmpiandVVTJLNzBMS2hsVVU3N1RZeFJ0SHBZejd2SzhPQmlUek8vSFpqbUZPMmsyY0NLCmxmdFBSTk90MWw4U1FtMitiWDllL1lQVUNDSE9uK2FoK2htclMwc0FacG01b0dITkhaN0xreG5nQUx2YjJRUTcKaWVnb1M1WVU5ZlBDdkc2dGg0SUZ1N2FhTGhtbC9tVlNjbm9Bc1V3d3BBMmsrd0lPdFdpSzU2eWp0cHAxTVhlQQpIdnFpQmNOakFxQlJ0YW05MFFZb084Uzc5WWxHSTZVZWtmZ0VNeGh5WW4zeUtaam9hMTB0eG5KRlY4dFhqbEh0ClpKdGRVK2hDY251eWJMN1ZDQ1loWi9MRnNIUlhvMFBhT1ZRaEZNR3JscTJJZG4rVngyQkpSaE1hb0w1M29wSGcKWndJREFRQUIKLS0tLS1FTkQgUFVCTElDIEtFWS0tLS0tCg==",
+      "publicKeyId": "0f00cf0adba82eacc0929c1015c453a7"
+    },
+    "certificate": {
+      "required": true,
+      "signatureAlgorithm": "RS256",
+      "publicKey": "-----BEGIN PUBLIC KEY-----\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAtguqouRTxaMsjlwrIDNL\nd9kP1d0XtAPi2njbjwUU2K70LKhlUU77TYxRtHpYz7vK8OBiTzO/HZjmFO2k2cCK\nlftPRNOt1l8SQm2+bX9e/YPUCCHOn+ah+hmrS0sAZpm5oGHNHZ7LkxngALvb2QQ7\niegoS5YU9fPCvG6th4IFu7aaLhml/mVScnoAsUwwpA2k+wIOtWiK56yjtpp1MXeA\nHvqiBcNjAqBRtam90QYoO8S79YlGI6UekfgEMxhyYn3yKZjoa10txnJFV8tXjlHt\nZJtdU+hCcnuybL7VCCYhZ/LFsHRXo0PaOVQhFMGrlq2Idn+Vx2BJRhMaoL53opHg\nZwIDAQAB\n-----END PUBLIC KEY-----",
+      "publicKeyId": "0f00cf0adba82eacc0929c1015c453a7"
+    }
+  }
+}

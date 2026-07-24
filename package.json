@@ -1,0 +1,35 @@
+{
+  "name": "NexSchool - Kids School ERP - Complete School, Preschool & Daycare Management System-wocsol-premium-installer",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Reusable WOCSOL Premium installer template for Next.js payloads.",
+  "scripts": {
+    "dev": "node scripts/wocsol-dev-server.cjs",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "adm-zip": "^0.5.16",
+    "bcryptjs": "^3.0.2",
+    "mysql2": "^3.14.1",
+    "next": "^15.5.19",
+    "next-auth": "^4.24.11",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "react-icons": "^5.5.0"
+  },
+  "devDependencies": {
+    "@types/adm-zip": "^0.5.7",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "typescript": "^5"
+  },
+  "wocsol": {
+    "packageType": "premium-installer",
+    "template": "nextjs",
+    "payloadId": "8a97907b-02e9-4698-992b-5417c59d68ee",
+    "runtimeVersion": "premium-runtime-1"
+  }
+}
